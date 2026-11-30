@@ -92,7 +92,45 @@ export default defineConfig({
               label: "Specification",
               link: "/spec",
               icon: "document",
-              items: [{ label: "Specification", items: ["spec"] }],
+              items: [
+                {
+                  label: "プロジェクト",
+                  items: [
+                    { slug: "spec", label: "Introduction" },
+                    "spec/project",
+                    "spec/user-story",
+                  ],
+                },
+                {
+                  label: "モデルリファレンス",
+                  items: [
+                    { slug: "spec/model", label: "概要" },
+                    "spec/model/account",
+                    "spec/model/note",
+                    "spec/model/drive",
+                    "spec/model/list",
+                    "spec/model/notification",
+                    "spec/model/event",
+                  ],
+                },
+                {
+                  label: "API エンドポイント",
+                  items: [
+                    { slug: "spec/endpoint", label: "概要" },
+                    "spec/endpoint/account",
+                    "spec/endpoint/drive",
+                    "spec/endpoint/list",
+                    "spec/endpoint/notes",
+                    "spec/endpoint/notification",
+                    "spec/endpoint/search",
+                    "spec/endpoint/timeline",
+                  ],
+                },
+                {
+                  label: "設計",
+                  items: ["spec/module", "spec/authorization"],
+                },
+              ],
             },
           ],
           {
@@ -112,6 +150,6 @@ export default defineConfig({
       ],
     }),
     react(),
-    pele(),
+    pele({ zoom: true }),
   ],
 });
