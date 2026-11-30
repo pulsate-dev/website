@@ -6,6 +6,7 @@ import starlightOpenAPIPlugin, {
   openAPISidebarGroups,
 } from "starlight-openapi";
 import starlightSidebarTopics from "starlight-sidebar-topics";
+import { pele } from "astro-pele";
 
 // https://astro.build/config
 export default defineConfig({
@@ -111,5 +112,6 @@ export default defineConfig({
       ],
     }),
     react(),
+    pele(),
   ],
 });
