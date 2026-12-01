@@ -150,6 +150,14 @@ export default defineConfig({
       ],
     }),
     react(),
-    pele({ zoom: true }),
+    pele(),
+    {
+      name: "pele-lightbox",
+      hooks: {
+        "astro:config:setup": ({ injectScript }) => {
+          injectScript("page", 'import "/src/content/scripts/pele-lightbox.ts";');
+        },
+      },
+    },
   ],
 });
