@@ -10,5 +10,7 @@
   // pulsate-dev/infra manages, so cutover and rollback need no DNS change.
   "routes": [{ "pattern": "pulsate.dev/*", "zone_name": "pulsate.dev" }],
   "workers_dev": false,
-  "preview_urls": false,
+  // Version URLs stay on so preview.yaml can publish per-branch aliases; the
+  // production route is unaffected by them.
+  "preview_urls": true,
 }
