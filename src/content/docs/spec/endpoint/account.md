@@ -2,7 +2,7 @@
 title: "アカウントAPI"
 ---
 
-## `POST /accounts` ✓
+## `POST /accounts`
 
 新規アカウントを作成する
 正確には登録中の状態のアカウントを作成し,アカウント登録スキームを開始するものである.
@@ -74,7 +74,7 @@ body: `application/json`
 - `ACCOUNT_NAME_IN_USE`: アカウント名が既に使用されている
 - `EMAIL_IN_USE` : メールアドレスが既に使用されている
 
-## `PATCH /accounts/{account_name}` ✓
+## `PATCH /accounts/{account_name}`
 
 アカウント情報を指定のパラメータで編集するエンドポイント.
 
@@ -191,7 +191,7 @@ ETag が一致しないときは 412 Precondition Failed のエラーとなる. 
 
 - `INVALID_ETAG`: ETagが不正である
 
-## `PUT /accounts/{account_name}/freeze` ✓
+## `PUT /accounts/{account_name}/freeze`
 
 アカウントを凍結するエンドポイント.
 
@@ -257,7 +257,7 @@ ETag が一致しないときは 412 Precondition Failed のエラーとなる. 
 
 - `ACCOUNT_NOT_FOUND`: アカウントが見つからない.
 
-## `DELETE /accounts/{account_name}/freeze` ✓
+## `DELETE /accounts/{account_name}/freeze`
 
 アカウントを凍結解除する(解凍と表記することもある).
 
@@ -306,7 +306,7 @@ ETag が一致しないときは 412 Precondition Failed のエラーとなる. 
 
 - `ACCOUNT_NOT_FOUND`: アカウントが見つからない.
 
-## `POST /accounts/{account_name}/resend_verify_email` ✓
+## `POST /accounts/{account_name}/resend_verify_email`
 
 メールアドレスの検証コードを再送
 
@@ -358,7 +358,7 @@ body: `application/json`
 
 - `ACCOUNT_NOT_FOUND`: アカウントが見つからない
 
-## `POST /accounts/{account_name}/verify_email` ✓
+## `POST /accounts/{account_name}/verify_email`
 
 メールアドレス認証が終了していないアカウントに対して,
 
@@ -414,7 +414,7 @@ body: `application/json`
 
 - `ACCOUNT_NOT_FOUND`: 指定した名前のアカウントは存在しない.
 
-## `POST /login` ✓
+## `POST /login`
 
 ログインして認証/更新トークンを作成します.
 
@@ -485,7 +485,7 @@ body: `application/json`
 
 - `YOU_ARE_FROZEN`: ログインしようとしたアカウントは凍結されている
 
-## `POST /refresh` ✓
+## `POST /refresh`
 
 更新トークンで認証トークンを再発行
 
@@ -535,7 +535,7 @@ body: `application/json`
 - `INVALID_TOKEN`: 更新トークンが不正
 - `EXPIRED_TOKEN`: トークンの有効期限切れ
 
-## `GET /accounts/{account_name}` ✓
+## `GET /accounts/{account_name}`
 
 アカウント情報を取得
 
@@ -587,7 +587,7 @@ body: `application/json`
 
 - `ACCOUNT_NOT_FOUND`: 指定した名前のアカウントは存在しない
 
-## `PUT /accounts/{account_name}/silence` ✓
+## `PUT /accounts/{account_name}/silence`
 
 アカウントをサイレンスする.モデレータ以上の権限を持つアカウント認証情報が必要.
 
@@ -638,7 +638,7 @@ body: `application/json`
 
 - `ACCOUNT_NOT_FOUND`: 指定した名前のアカウントは存在しない.
 
-## `DELETE /accounts/{account_name}/silence` ✓
+## `DELETE /accounts/{account_name}/silence`
 
 アカウントをサイレンス解除
 
@@ -687,7 +687,7 @@ body: `application/json`
 
 - `ACCOUNT_NOT_FOUND`: 指定した名前のアカウントは存在しない
 
-## `POST /accounts/{account_name}/follow` ✓
+## `POST /accounts/{account_name}/follow`
 
 指定したアカウントをフォロー
 
@@ -745,7 +745,7 @@ body: `application/json`
 
 - `ACCOUNT_NOT_FOUND`: 指定した名前のアカウントは存在しない.
 
-## `DELETE /accounts/{account_name}/follow` ✓
+## `DELETE /accounts/{account_name}/follow`
 
 フォローを解除します
 
