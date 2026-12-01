@@ -64,7 +64,7 @@ jobs:
         run: |
           url=$(jq -r 'select(.type == "version-upload") | .preview_alias_url // empty' "$OUTPUT" | tail -n 1)
           if [ -z "$url" ]; then
-            echo "::error::No preview alias URL in wrangler output"
+            echo "::error::No preview alias URL in wrangler output. Check that Preview URLs are enabled on the website Worker and the account has a workers.dev subdomain."
             cat "$OUTPUT"
             exit 1
           fi
