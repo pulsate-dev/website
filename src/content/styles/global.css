@@ -32,3 +32,79 @@
   --sl-color-gray-7: #f3f7f9;
   --sl-color-black: #ffffff;
 }
+
+/* Mermaid (Pele) follows Starlight's theme so the manual theme toggle applies. */
+:root {
+  --pele-bg: var(--sl-color-bg);
+  --pele-fg: var(--sl-color-text);
+  --pele-muted: var(--sl-color-gray-3);
+  --pele-line: var(--sl-color-gray-3);
+  --pele-surface: var(--sl-color-gray-6);
+  --pele-surface-alt: var(--sl-color-gray-5);
+  --pele-border: var(--sl-color-gray-4);
+  --pele-accent: var(--sl-color-accent);
+  --pele-font: var(--sl-font);
+}
+
+.pele-diagram {
+  margin: 1.5rem 0;
+  overflow-x: auto;
+}
+
+.pele-diagram svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-inline: auto;
+}
+
+.pele-diagram {
+  cursor: zoom-in;
+}
+
+.pele-lightbox {
+  width: min(96vw, 1600px);
+  height: 90vh;
+  max-width: none;
+  max-height: none;
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 0.5rem;
+  background: var(--sl-color-bg);
+  color: var(--sl-color-text);
+}
+
+.pele-lightbox::backdrop {
+  background: rgb(0 0 0 / 0.6);
+}
+
+.pele-lightbox-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.pele-lightbox-stage svg {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.pele-lightbox-close {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 1;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 0.25rem;
+  background: var(--sl-color-bg);
+  color: var(--sl-color-text);
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+}
